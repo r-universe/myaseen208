@@ -14,12 +14,6 @@
 [submodule "PakPC2023"]
 	path = PakPC2023
 	url = https://github.com/myaseen208/pakpc2023
-[submodule "PakPMICS2014Ch"]
-	path = PakPMICS2014Ch
-	url = https://github.com/myaseen208/pakpmics2014ch
-[submodule "PakPMICS2014HH"]
-	path = PakPMICS2014HH
-	url = https://github.com/myaseen208/pakpmics2014hh
 [submodule "PakPMICS2014HL"]
 	path = PakPMICS2014HL
 	url = https://github.com/myaseen208/pakpmics2014hl
@@ -29,21 +23,6 @@
 [submodule "PakPMICS2018"]
 	path = PakPMICS2018
 	url = https://github.com/myaseen208/pakpmics2018
-[submodule "PakPMICS2018bh"]
-	path = PakPMICS2018bh
-	url = https://github.com/myaseen208/pakpmics2018bh
-[submodule "PakPMICS2018fs"]
-	path = PakPMICS2018fs
-	url = https://github.com/myaseen208/pakpmics2018fs
-[submodule "PakPMICS2018hh"]
-	path = PakPMICS2018hh
-	url = https://github.com/myaseen208/pakpmics2018hh
-[submodule "PakPMICS2018mm"]
-	path = PakPMICS2018mm
-	url = https://github.com/myaseen208/pakpmics2018mm
-[submodule "PakPMICS2018mn"]
-	path = PakPMICS2018mn
-	url = https://github.com/myaseen208/pakpmics2018mn
 [submodule "StabilityApp"]
 	path = StabilityApp
 	url = https://github.com/myaseen208/stabilityapp
